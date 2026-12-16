@@ -1,8 +1,10 @@
 # Hand Tracking & Finger Counter
 
-Real-time hand tracking and raised-finger counting with **Python**, **OpenCV** and Google's **MediaPipe Hand Landmarker**.
+A computer vision project: Real-time hand tracking and raised-finger counting with **Python**, **OpenCV** and Google's **MediaPipe Hand Landmarker**.
 
-![Demo](images/Image_00.png)
+<p align="center">
+  <img src="images/Image_00.png" alt="Demo" width="50%">
+</p>
 
 ## What it does
 
@@ -40,4 +42,5 @@ The notebook explains this step by step with pictures, and its "Code Graveyard" 
 
 ## Credits
 
-Hand landmark detection by [MediaPipe](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker) (Google).
+- Hand landmark detection by [MediaPipe](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker) (Google)
+- Video capture and drawing with [OpenCV](https://opencv.org) [](https://pypi.org/project/opencv-python/)
